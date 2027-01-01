@@ -1,0 +1,8 @@
+{
+  "version": "1.0.16",
+  "versionCode": 17,
+  "packageName": "com.ruangoffline.player",
+  "apkUrl": "https://github.com/slitheriopromods/ruang-offline-updates/releases/download/v1.0.16/Flots.apk",
+  "sha256": "84173be9278efd97ca79d221a671e9e361ba3f131a1e57be42339df1d880d32f",
+  "notes": "Flots 1.0.16: lagu dari Drive, video klip di dalam APK, semua drama auto-download saat online, halaman Update satu layar penuh dengan tombol X."
+}
